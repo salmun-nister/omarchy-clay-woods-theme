@@ -53,25 +53,25 @@ To return to a previously installed theme, run `omarchy theme set <theme-name>`.
 
 ![Contact sheet of all 15 Clay Woods wallpapers, labeled by filename (not a desktop screenshot)](screenshots/wallpapers.jpg)
 
-*Labeled contact sheet of the 15 delivered wallpapers (14 woodland scenes plus 1 holiday bonus); not a desktop screenshot. Every image in `backgrounds/` is a 3840 × 2160 (16:9) 4K sRGB JPEG.*
+*Labeled contact sheet of the 15 delivered wallpapers (14 woodland scenes plus 1 holiday bonus); not a desktop screenshot. Every image in `backgrounds/` is a 3840 × 2160 (16:9) 4K sRGB WebP.*
 
 | # | Wallpaper | Scene |
 |---|---|---|
-| 01 | [Golden Elk](backgrounds/01-golden-elk.jpg) | A gentle sculpted bull Roosevelt elk with carved chocolate mane and branching ivory antlers framed against warm golden-hour forest bokeh |
-| 02 | [Pine Porcupine](backgrounds/02-pine-porcupine.jpg) | A round, goofy clay porcupine with blunt cream-tipped quills clinging to cinnamon jigsaw-bark ponderosa pine in Central Oregon high-desert dusk |
-| 03 | [Otter Drift](backgrounds/03-otter-drift.jpg) | A grinning clay river otter floating on its back in dark silky teal ripples, kicking up its webbed paws while hugging a speckled clay pebble |
-| 04 | [Sasquatch Peek](backgrounds/04-sasquatch-peek.jpg) | A shy, friendly clay Sasquatch peeking mischievously around a mossy Western red cedar trunk against misty evergreen bokeh |
-| 05 | [Jay Perch](backgrounds/05-jay-perch.jpg) | A spunky cobalt-and-charcoal clay Steller's jay with a jaunty sculpted crest perched on a lichen-tufted Douglas fir twig with a hanging pinecone |
-| 06 | [Slug Dewdrop](backgrounds/06-slug-dewdrop.jpg) | A bright chanterelle-yellow clay Pacific banana slug gliding along a curved sword fern frond to inspect a single hanging dewdrop |
-| 07 | [Birch Bandit](backgrounds/07-birch-bandit.jpg) | A mischievous clay raccoon perched on a peeling white paper birch log, holding a wet speckled river pebble with a tiny hanging droplet |
-| 08 | [Beaver Chew](backgrounds/08-beaver-chew.jpg) | A chubby buck-toothed clay beaver with a cross-hatched paddle tail sitting on crossed mossy cedar logs while hugging a freshly gnawed birch stick |
-| 09 | [Salmon Leap](backgrounds/09-salmon-leap.jpg) | A determined silver-teal and coral clay Chinook salmon breaching low over a mossy clay boulder and sculpted splash against dark river bokeh |
-| 10 | [Berry Cub](backgrounds/10-berry-cub.jpg) | A chunky matte-charcoal clay black bear cub with a purple berry smudge on its snout holding a leafy sprig of salmonberries and huckleberries |
-| 11 | [Squirrel Stash](backgrounds/11-squirrel-stash.jpg) | A wide-eyed clay Douglas squirrel perched on a mossy cedar stump clutching a Douglas fir cone beside a glowing cluster of golden chanterelles |
-| 12 | [Raccoon Crew](backgrounds/12-raccoon-crew.jpg) | Three playful clay raccoons gathered on a peeling paper birch log, one holding a sword fern umbrella and another hanging upside-down from a fir branch |
-| 13 | [Frost Fox](backgrounds/13-frost-fox.jpg) | A cozy burnt-orange clay red fox curled warmly inside a dry cedar-root hollow beneath a snow-dusted sword fern on a frosty mossy floor |
-| 14 | [Moonlit Owl](backgrounds/14-moonlit-owl.jpg) | A fluffy clay barred owl tucked cozily inside a moss-rimmed Douglas fir hollow gazing out across moonlit twilight forest bokeh |
-| 15 | [Christmas Elk](backgrounds/15-christmas-elk.jpg) *(Bonus)* | The bull Roosevelt elk decked out for the holidays with glowing multicolor clay string lights draped across its ivory antlers |
+| 01 | [Golden Elk](backgrounds/01-golden-elk.webp) | A gentle sculpted bull Roosevelt elk with carved chocolate mane and branching ivory antlers framed against warm golden-hour forest bokeh |
+| 02 | [Pine Porcupine](backgrounds/02-pine-porcupine.webp) | A round, goofy clay porcupine with blunt cream-tipped quills clinging to cinnamon jigsaw-bark ponderosa pine in Central Oregon high-desert dusk |
+| 03 | [Otter Drift](backgrounds/03-otter-drift.webp) | A grinning clay river otter floating on its back in dark silky teal ripples, kicking up its webbed paws while hugging a speckled clay pebble |
+| 04 | [Sasquatch Peek](backgrounds/04-sasquatch-peek.webp) | A shy, friendly clay Sasquatch peeking mischievously around a mossy Western red cedar trunk against misty evergreen bokeh |
+| 05 | [Jay Perch](backgrounds/05-jay-perch.webp) | A spunky cobalt-and-charcoal clay Steller's jay with a jaunty sculpted crest perched on a lichen-tufted Douglas fir twig with a hanging pinecone |
+| 06 | [Slug Dewdrop](backgrounds/06-slug-dewdrop.webp) | A bright chanterelle-yellow clay Pacific banana slug gliding along a curved sword fern frond to inspect a single hanging dewdrop |
+| 07 | [Birch Bandit](backgrounds/07-birch-bandit.webp) | A mischievous clay raccoon perched on a peeling white paper birch log, holding a wet speckled river pebble with a tiny hanging droplet |
+| 08 | [Beaver Chew](backgrounds/08-beaver-chew.webp) | A chubby buck-toothed clay beaver with a cross-hatched paddle tail sitting on crossed mossy cedar logs while hugging a freshly gnawed birch stick |
+| 09 | [Salmon Leap](backgrounds/09-salmon-leap.webp) | A determined silver-teal and coral clay Chinook salmon breaching low over a mossy clay boulder and sculpted splash against dark river bokeh |
+| 10 | [Berry Cub](backgrounds/10-berry-cub.webp) | A chunky matte-charcoal clay black bear cub with a purple berry smudge on its snout holding a leafy sprig of salmonberries and huckleberries |
+| 11 | [Squirrel Stash](backgrounds/11-squirrel-stash.webp) | A wide-eyed clay Douglas squirrel perched on a mossy cedar stump clutching a Douglas fir cone beside a glowing cluster of golden chanterelles |
+| 12 | [Raccoon Crew](backgrounds/12-raccoon-crew.webp) | Three playful clay raccoons gathered on a peeling paper birch log, one holding a sword fern umbrella and another hanging upside-down from a fir branch |
+| 13 | [Frost Fox](backgrounds/13-frost-fox.webp) | A cozy burnt-orange clay red fox curled warmly inside a dry cedar-root hollow beneath a snow-dusted sword fern on a frosty mossy floor |
+| 14 | [Moonlit Owl](backgrounds/14-moonlit-owl.webp) | A fluffy clay barred owl tucked cozily inside a moss-rimmed Douglas fir hollow gazing out across moonlit twilight forest bokeh |
+| 15 | [Christmas Elk](backgrounds/15-christmas-elk.webp) *(Bonus)* | The bull Roosevelt elk decked out for the holidays with glowing multicolor clay string lights draped across its ivory antlers |
 
 ## Credits
 

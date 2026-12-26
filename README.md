@@ -1,4 +1,10 @@
-<h1 align="center">Clay Woods</h1>
+<div align="center">
+
+# Clay Woods
+
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/clay-woods)
+
+</div>
 
 A cozy, dark Omarchy theme inspired by stop-motion claymation and Pacific Northwest woodland wildlife. Built on matte forest loam with warm clay syntax colors, a 7-color woodland active window border, and 15 original 4K wallpapers.
 
